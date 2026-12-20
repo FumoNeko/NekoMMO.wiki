@@ -27,7 +27,9 @@ $1000 + (20 \times \text{CurrentLevel})$
 
 You can calculate the total experience required to reach a level from level 0 using the formula:
 $(1000 \times \text{Level}) + (10 \times \text{Level}) \times (\text{Level} − 1)$
+
 For example level 10:
+
 $(1000 \times 10) + (10*10) \times (10-1)$
 $10,000 + 100 \times 9$
 $10,000 + 900$
