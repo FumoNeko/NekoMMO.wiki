@@ -31,8 +31,11 @@ $(1000 \times \text{Level}) + (10 \times \text{Level}) \times (\text{Level} − 
 For example level 10:
 
 $(1000 \times 10) + (10*10) \times (10-1)$
+
 $10,000 + 100 \times 9$
+
 $10,000 + 900$
+
 $10,900$
 
 | Level | XP To Next Level | Total XP from 0 |
