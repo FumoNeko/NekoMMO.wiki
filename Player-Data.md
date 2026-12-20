@@ -1,7 +1,7 @@
 Player data is stored in `/config/PlayerData.yml`
 It is stored this way on purpose instead of as NBT or a proprietary binary format to allow for the server owner to edit and customize experience data while the server is offline.
 
-It is not recommended to edit config files while the server is online, as the mod keeps an open handle on every file while the server is running, which can interfere with the synchronized locks (similar to mutex locks in c++. [learn about dekker's algorithm here](https://www.youtube.com/watch?v=MqnpIwN7dz0))
+It is not recommended to edit config files while the server is online, as the mod keeps an open handle on every file while the server is running, which can interfere with the synchronized locks (similar to mutex locks in c++. [learn about dekker's algorithm here](https://www.youtube.com/watch?v=MqnpIwN7dz0)). Also, it won't do anything anyway because the file is only read on initialization. A server restart is required to make manual changes to this file. It is instead recommended to use commands to edit skill data while the server is online.
 
 ### An example of PlayerData.yml
 ```yaml
