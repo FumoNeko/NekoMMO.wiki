@@ -56,7 +56,7 @@ $10,900$
 
 # Treasures
 ## Behavior
-Treasure drops roll on breaking any block in its table. You cannot roll multiple treasures at once. The chance to drop any treasure does not scale with level, it is fixed to the drop chance in table. The minimum level describes the level at which the treasure can be rolled (you cannot get glowstone dust from dirt before excavation level 50, for example)
+Treasure drops roll on breaking any block in its table. You can roll multiple treasures at once, although the chances of this are rare considering the low default values. The chance to drop any treasure does not scale with level, it is fixed to the drop chance in table. The minimum level describes the level at which the treasure can be rolled (you cannot get glowstone dust from dirt before excavation level 50, for example)
 
 ## Default Treasures
 These values are configurable in `/config/treasures.yml`
