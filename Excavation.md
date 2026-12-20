@@ -56,7 +56,7 @@ $10,900$
 
 # Treasures
 ## Behavior
-Treasure drops roll on breaking any block in its table. You can roll multiple treasures at once, although the chances of this are exceedingly rare considering the low default values.
+Treasure drops roll on breaking any block in its table. It drops in addition to the original block broken. You can roll multiple treasures at once, although the chances of this are exceedingly rare considering the low default values.
 
 The chance to drop any treasure does not scale with level, it is fixed to the drop chance in its table. A player at level 50 Excavation has the same chance to drop glowstone dust from dirt as a player at level 1000 Excavation.
 
