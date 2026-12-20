@@ -60,6 +60,7 @@ Treasure drops roll on breaking any block in its table. You cannot roll multiple
 
 ## Default Treasures
 These values are configurable in `/config/treasures.yml`
+
 The defaults are configured as follows:
 | Treasure       | Block Broken | Minimum Level | Chance | 
 | -------------- | ------------ | ------------- | ------ |
