@@ -19,6 +19,7 @@ Excavation levels up through digging specific blocks with a shovel. The max leve
 | scorched grass     | 40                |
 | rich scorched dirt | 60                |
 | brimsand           | 40                |
+| sulfur block       | 40                |
 
 ## Level Curve
 Experience is hardcoded to be a linear curve. The formula for the experience cap for each level is:
@@ -80,4 +81,8 @@ The defaults are configured as follows:
 | cobweb         | clay         | 750           | 5%     |
 | quartz         | dirt, grass, retro grass, sand, gravel, soul sand | 850           | 0.5%   |
 | netherrack     | gravel       | 850           | 0.5%   |
-
+| sulfur         | brimsand, sulfur block, scorched dirt, scorched grass, rich scorched dirt | 25 | 4% |
+| coal           | dirt, gravel, scorched dirt | 75 | 3% |
+| nethercoal     | scorched dirt, scorched grass, rich scorched dirt, brimsand | 300 | 2% |
+| raw iron ore   | gravel, dirt | 400 | 0.3% |
+| raw gold ore   | gravel, sand, rich scorched dirt | 600 | 0.1% |
