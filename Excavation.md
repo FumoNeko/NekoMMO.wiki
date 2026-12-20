@@ -2,7 +2,7 @@
 Excavation is a skill in NekoMMO that is based on gathering blocks typically broken with a shovel. At high levels of excavation, the player can uncover additional treasures within blocks broken with a shovel.
 
 # Leveling Up
-Excavation levels up through digging specific blocks with a shovel. The max level is 1000. The amount of experience gained is configurable in config/experiencebases.yml.
+Excavation levels up through digging specific blocks with a shovel. The max level is 1000. The amount of experience gained is configurable in `config/experiencebases.yml`.
 
 ## Default Experience Values
 | Block              | Experience Gained |
@@ -59,6 +59,7 @@ $10,900$
 Treasure drops roll on breaking any block in its table. You cannot roll multiple treasures at once. The chance to drop any treasure does not scale with level, it is fixed to the drop chance in table. The minimum level describes the level at which the treasure can be rolled (you cannot get glowstone dust from dirt before excavation level 50, for example)
 
 ## Default Treasures
+These values are configurable in `/config/treasures.yml`
 The defaults are configured as follows:
 | Treasure       | Block Broken | Minimum Level | Chance | 
 | -------------- | ------------ | ------------- | ------ |
