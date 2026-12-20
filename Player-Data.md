@@ -13,7 +13,7 @@ abcdefgh-1234-5678-ijkl-mnopqrstuvwxy:
       xp: 360
 ```
 
-On initialization, player data is loaded into the server into a "global" hashmap that keeps a handle of the player object passed to it from an injected mixin, which, for now, only serves to grab the player's UUID and to send private chat messages to the player on level up. In addition, the skill objects for each skill are also stored in this hashmap for in-memory editing.
+On initialization, player data is loaded into the server into a "global" hashmap that keeps a handle of the player object passed to it from an injected mixin, which, for now, only serves to grab the player's UUID and to send private chat messages to the player on level up. In addition, the skill objects for each player's skills are also stored in this hashmap for in-memory editing.
 
 According to `/config/config.yml`, a variable called SaveInterval dictates the time it takes for a save action to happen, which writes the current experience values in each player's skill objects to PlayerData.yml, which by default occurs every 300 seconds (5 minutes).
 
