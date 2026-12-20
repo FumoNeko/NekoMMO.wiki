@@ -10,14 +10,14 @@ Excavation levels up through digging specific blocks with a shovel. The max leve
 | clay               | 40                |
 | dirt               | 40                |
 | grass              | 40                |
-| retro_grass        | 40                |
+| retro grass        | 40                |
 | gravel             | 40                |
 | sand               | 40                |
-| soul_sand          | 40                |
+| soul sand          | 40                |
 | mud                | 80                |
-| scorched_dirt      | 40                |
-| scorched_grass     | 40                |
-| rich_scorched_dirt | 60                |
+| scorched dirt      | 40                |
+| scorched grass     | 40                |
+| rich scorched dirt | 60                |
 | brimsand           | 40                |
 
 ## Level Curve
