@@ -63,26 +63,26 @@ The defaults are configured as follows:
 | Treasure       | Block Broken | Minimum Level | Chance | 
 | -------------- | ------------ | ------------- | ------ |
 | stick          | mud          | 10            | 2%     |
+| sulfur         | brimsand, sulfur block, scorched dirt, scorched grass, rich scorched dirt | 25 | 4% |
 | glowstone dust | dirt, grass, retro grass, sand | 50 | 5% | 
 | feather        | mud          | 50            | 1%     |
+| coal           | dirt, gravel, scorched dirt | 75 | 3% |
 | gunpowder      | gravel       | 100           | 10%    |
 | slime ball     | clay         | 150           | 5%     |
 | bone           | gravel, mud  | 200           | 10%    |
 | apple          | grass, retro grass | 250           | 0.1%   |
 | egg            | grass, retro grass | 250           | 1%     |
 | string         | clay         | 250           | 5%     |
+| nethercoal     | scorched dirt, scorched grass, rich scorched dirt, brimsand | 300 | 2% |
 | diamond        | dirt, grass, retro grass, sand, gravel, clay, soul sand, mud | 350           | 0.13%  |
+| raw iron ore   | gravel, dirt | 400 | 0.3% |
 | red mushroom   | dirt, grass, retro grass, mud | 500           | 0.5%   |
 | brown mushroom | dirt, grass, retro grass, mud | 500           | 0.5%   |
 | bucket         | clay         | 500           | 0.1%   |
 | clock          | clay         | 500           | 0.1%   |
+| raw gold ore   | gravel, sand, rich scorched dirt | 600 | 0.1% |
 | soul sand      | sand         | 650           | 0.5%   |
 | cake           | dirt, grass, retro grass, sand, gravel, clay, soul sand | 750           | 0.05%  |
 | cobweb         | clay         | 750           | 5%     |
 | quartz         | dirt, grass, retro grass, sand, gravel, soul sand | 850           | 0.5%   |
 | netherrack     | gravel       | 850           | 0.5%   |
-| sulfur         | brimsand, sulfur block, scorched dirt, scorched grass, rich scorched dirt | 25 | 4% |
-| coal           | dirt, gravel, scorched dirt | 75 | 3% |
-| nethercoal     | scorched dirt, scorched grass, rich scorched dirt, brimsand | 300 | 2% |
-| raw iron ore   | gravel, dirt | 400 | 0.3% |
-| raw gold ore   | gravel, sand, rich scorched dirt | 600 | 0.1% |
