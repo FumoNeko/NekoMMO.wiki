@@ -86,3 +86,6 @@ The defaults are configured as follows:
 | cobweb         | clay         | 750           | 5%     |
 | quartz         | dirt, grass, retro grass, sand, gravel, soul sand | 850           | 0.5%   |
 | netherrack     | gravel       | 850           | 0.5%   |
+
+# Grinding
+There is no anti-grind protection like traditional mcMMO, nor is it a planned feature. Blocks you break can be placed and mined again for more experience, and they will also roll treasure drops again. Theoretically, you could make a piston machine to grind scorched dirt or brimsand for nether coal and set up an autoclicker or a macro script to level up while AFK. The server owner is expected to change the config values to balance this. Some drops, like nether coal, for example, can prove to be extremely lucrative if farmed in this fashion, but it requires a high level of excavation.
