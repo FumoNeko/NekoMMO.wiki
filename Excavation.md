@@ -65,15 +65,11 @@ The defaults are configured as follows:
 | glowstone dust | dirt, grass, retro grass, sand | 50 | 5% | 
 | feather        | mud          | 50            | 1%     |
 | gunpowder      | gravel       | 100           | 10%    |
-| potato         | dirt, mud    | 100           | 3%     |
 | slime ball     | clay         | 150           | 5%     |
 | bone           | gravel, mud  | 200           | 10%    |
 | apple          | grass, retro grass | 250           | 0.1%   |
 | egg            | grass, retro grass | 250           | 1%     |
 | string         | clay         | 250           | 5%     |
-| music disc 13  | dirt, grass, retro grass, sand, gravel, clay, soul sand | 250           | 0.05%  |
-| music disc cat | dirt, grass, retro grass, sand, gravel, clay, soul sand | 250           | 0.05%  |
-| cocoa beans    | dirt, grass, retro grass, mud | 350           | 1.33%  |
 | diamond        | dirt, grass, retro grass, sand, gravel, clay, soul sand, mud | 350           | 0.13%  |
 | red mushroom   | dirt, grass, retro grass, mud | 500           | 0.5%   |
 | brown mushroom | dirt, grass, retro grass, mud | 500           | 0.5%   |
