@@ -30,7 +30,7 @@ $(1000 \times \text{Level}) + (10 \times \text{Level}) \times (\text{Level} − 
 
 For example level 10:
 
-$(1000 \times 10) + (10*10) \times (10-1)$
+$(1000 \times 10) + (10 \times 10) \times (10-1)$
 
 $10,000 + 100 \times 9$
 
